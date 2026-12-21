@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kartik Pricing Cards</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<h1>Choose Your Plan</h1>
+<p class="sub">Simple pricing by Kartik. Switch Monthly and Yearly to see price change.</p>
+<div class="toggle">
+<span>Monthly</span>
+<button id="toggleBtn" aria-label="Toggle billing"><span id="knob"></span></button>
+<span>Yearly <b class="save">Save 20%</b></span>
+</div>
+<section class="cards">
+<article class="card">
+<h2>Starter</h2>
+<p class="price">Rs.<span class="amount" data-monthly="199" data-yearly="159">199</span><small>/month</small></p>
+<ul><li>1 Website</li><li>Basic Support</li><li>5 GB Storage</li><li>Free SSL</li></ul>
+<button class="btn">Choose Starter</button>
+</article>
+<article class="card popular">
+<div class="badge">Popular</div>
+<h2>Pro</h2>
+<p class="price">Rs.<span class="amount" data-monthly="499" data-yearly="399">499</span><small>/month</small></p>
+<ul><li>5 Websites</li><li>Priority Support</li><li>50 GB Storage</li><li>Free Domain</li></ul>
+<button class="btn">Choose Pro</button>
+</article>
+<article class="card">
+<h2>Team</h2>
+<p class="price">Rs.<span class="amount" data-monthly="999" data-yearly="799">999</span><small>/month</small></p>
+<ul><li>Unlimited Websites</li><li>24x7 Support</li><li>200 GB Storage</li><li>Team Access</li></ul>
+<button class="btn">Choose Team</button>
+</article>
+</section>
+<p class="foot">Made by Kartik | Diploma in IT, Feroze Gandhi Polytechnic, Raebareli</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
